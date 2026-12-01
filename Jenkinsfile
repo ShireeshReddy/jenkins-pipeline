@@ -49,7 +49,7 @@
 // }
 // }
 
-node('build-in') {
+node('built-in') {
     stage('continuous download')
     {
         //downloading source code from git
